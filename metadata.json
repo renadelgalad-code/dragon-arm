@@ -1,0 +1,6 @@
+{
+  "name": "GermanExamTrainer — Deutsch A1 bis B2",
+  "description": "Free, open-source practice exams for German A1, A2, B1, and B2 certificate tests with interactive vocabulary games, timers, auto-marking, speaking trainer, and Anki export.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

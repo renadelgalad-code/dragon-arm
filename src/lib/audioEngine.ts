@@ -5,7 +5,7 @@
  * and smooth leveling) with zero reverb/echo, plus soft procedural SFX.
  */
 
-const MUSIC_SRC = '/assets/aistudio/_sk_dara_gideriken_-_Katibim_85a92d70.mp3';
+import MUSIC_SRC from '../assets/audio/katibim.mp3';
 const STORAGE_KEY_VOLUME = 'wortsprung_music_volume';
 /** Default slider position (0..1) — pure, ultra-soft whisper */
 export const DEFAULT_MUSIC_VOLUME = 0.25;

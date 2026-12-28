@@ -1,4 +1,8 @@
 import type { Stufe } from '@pruefung/core';
+import dragonA1Img from '../assets/dragons/dragon-a1.png';
+import dragonA2Img from '../assets/dragons/dragon-a2.png';
+import dragonB1Img from '../assets/dragons/dragon-b1.png';
+import dragonB2Img from '../assets/dragons/dragon-b2.png';
 
 export type RGB = readonly [number, number, number];
 
@@ -41,7 +45,7 @@ export const DRAGONS: Record<Stufe, DragonProfile> = {
     stufe: 'A1',
     name: 'Grüner Drache',
     title: 'Einstieg',
-    portrait: '/assets/aistudio/Gemini_Generated_Image__4__7e194ed3.png',
+    portrait: dragonA1Img,
     scale: [0.44, 0.86, 0.16],
     scaleDark: [0.16, 0.56, 0.08],
     belly: [0.92, 0.94, 0.42],
@@ -69,7 +73,7 @@ export const DRAGONS: Record<Stufe, DragonProfile> = {
     stufe: 'A2',
     name: 'Weißer Drache',
     title: 'Grundlagen',
-    portrait: '/assets/aistudio/Gemini_Generated_Image__3__91d32bb8.png',
+    portrait: dragonA2Img,
     scale: [0.95, 0.95, 0.97],
     scaleDark: [0.76, 0.77, 0.82],
     belly: [0.96, 0.92, 0.84],
@@ -97,7 +101,7 @@ export const DRAGONS: Record<Stufe, DragonProfile> = {
     stufe: 'B1',
     name: 'Blauer Drache',
     title: 'Mittelstufe',
-    portrait: '/assets/aistudio/Gemini_Generated_Image__2__79a14b59.png',
+    portrait: dragonB1Img,
     scale: [0.1, 0.48, 0.96],
     scaleDark: [0.06, 0.24, 0.64],
     belly: [0.92, 0.88, 0.74],
@@ -125,7 +129,7 @@ export const DRAGONS: Record<Stufe, DragonProfile> = {
     stufe: 'B2',
     name: 'Roter Drache',
     title: 'Fortgeschritten',
-    portrait: '/assets/aistudio/Gemini_Generated_Image__1__298b77a2.png',
+    portrait: dragonB2Img,
     scale: [0.92, 0.16, 0.09],
     scaleDark: [0.56, 0.06, 0.04],
     belly: [0.96, 0.68, 0.36],

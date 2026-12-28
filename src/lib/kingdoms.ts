@@ -1,8 +1,12 @@
 import { alleFragen, type Frage, type Kategorie, type Lernhilfe, type Stufe } from '@pruefung/core';
 import type { StageMechanic } from './encounterSystem';
+import hubSanctuaryImg from '../assets/images/hub_dragon_sanctuary_1798476742322.jpg';
+import mapA1Img from '../assets/images/map_a1_forest_1798476744393.jpg';
+import mapA2Img from '../assets/images/map_a2_ice_1798476744905.jpg';
+import mapB1Img from '../assets/images/map_b1_sky_1798476746070.jpg';
+import mapB2Img from '../assets/images/map_b2_fire_1798476746822.jpg';
 
-export const HUB_SANCTUARY_IMAGE =
-  '/src/assets/images/hub_dragon_sanctuary_1798476742322.jpg';
+export const HUB_SANCTUARY_IMAGE = hubSanctuaryImg;
 
 export interface StageDefinition {
   id: string;
@@ -80,7 +84,7 @@ export const KINGDOMS: Record<Stufe, KingdomConfig> = {
     englishName: 'Green Forest Kingdom',
     subtitle: 'Einstieg · Verzauberte Wälder',
     dragonName: 'Grüner Drache',
-    mapImage: '/src/assets/images/map_a1_forest_1798476744393.jpg',
+    mapImage: mapA1Img,
     portal: {
       x: 24.8,
       y: 46.5,
@@ -264,7 +268,7 @@ export const KINGDOMS: Record<Stufe, KingdomConfig> = {
     englishName: 'Crystal Ice Kingdom',
     subtitle: 'Grundlagen · Eisige Gipfel',
     dragonName: 'Weißer Drache',
-    mapImage: '/src/assets/images/map_a2_ice_1798476744905.jpg',
+    mapImage: mapA2Img,
     portal: {
       x: 41.2,
       y: 42.5,
@@ -448,7 +452,7 @@ export const KINGDOMS: Record<Stufe, KingdomConfig> = {
     englishName: 'Sky Mountain Kingdom',
     subtitle: 'Mittelstufe · Schwebende Inseln',
     dragonName: 'Blauer Drache',
-    mapImage: '/src/assets/images/map_b1_sky_1798476746070.jpg',
+    mapImage: mapB1Img,
     portal: {
       x: 56.4,
       y: 43.0,
@@ -644,7 +648,7 @@ export const KINGDOMS: Record<Stufe, KingdomConfig> = {
     englishName: 'Fire Fortress Kingdom',
     subtitle: 'Fortgeschritten · Vulkanisches Reich',
     dragonName: 'Roter Drache',
-    mapImage: '/src/assets/images/map_b2_fire_1798476746822.jpg',
+    mapImage: mapB2Img,
     portal: {
       x: 70.6,
       y: 46.5,
